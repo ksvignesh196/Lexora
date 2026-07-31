@@ -30,37 +30,13 @@ Lexora addresses this challenge by introducing an ambiguity detection and clarif
 
 ---
 
-# System Architecture
+## 🏗️ System Architecture
 
-```
-                 User
-                   │
-                   ▼
-          Flutter Mobile Application
-                   │
-                   ▼
-          Query Processing Module
-                   │
-                   ▼
-      Ambiguity Detection Engine
-                   │
-      ┌────────────┴────────────┐
-      │                         │
-Ambiguity Found?            No Ambiguity
-      │                         │
-      ▼                         ▼
-Clarification Dialog      AI Processing
-      │                         │
-      └────────────┬────────────┘
-                   ▼
-            Gemini AI API
-                   │
-                   ▼
-        Legal Response Generation
-                   │
-                   ▼
-             Response Rendering
-```
+<p align="center">
+  <img src="assets/images/lexora%20arch%20diagram.png" alt="Lexora System Architecture" width="1000">
+</p>
+
+Lexora follows a modular architecture consisting of a Flutter-based frontend, an ambiguity detection layer, a clarification engine, Google Gemini AI integration, conversation management, image analysis, and response rendering modules. The ambiguity resolution layer ensures that missing legal context is identified and clarified before the AI generates its final response.
 
 ---
 
