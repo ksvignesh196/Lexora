@@ -291,10 +291,6 @@ This project is released under the MIT License.
 
 **Vignesh K S**
 
-B.Tech Computer Science and Engineering (Cyber Security)
-
-VIT Chennai
-
 GitHub: https://github.com/ksvignesh196
 
 ---
